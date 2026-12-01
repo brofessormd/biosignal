@@ -1,12 +1,158 @@
 {
-  "updated": "2026-11-30T18:54:50.859244+00:00",
+  "updated": "2026-12-01T04:25:16.842127+00:00",
   "count": 65,
   "news": [
     {
-      "id": "lifespan_0_6361",
+      "id": "nature_0_5058",
+      "source": "nature",
+      "title": "Decoding the role of cellular senescence in wounds",
+      "summary": "Nature Aging, Published online: 27 November 2026; doi:10.1038/s43587-026-01294-wStudies that involve the direct manipulation of senescent cells, either by addition or elimination, in wound models have yielded conflicting results. This inconsistency p",
+      "date": "1 Ara 2026",
+      "dv": 20261201,
+      "cat": [
+        "longevity"
+      ],
+      "viral": 52,
+      "tiktok": "5K-20K",
+      "factStatus": "verified",
+      "tags": [
+        "aging"
+      ],
+      "url": "https://www.nature.com/articles/s43587-026-01294-w"
+    },
+    {
+      "id": "nature_1_4765",
+      "source": "nature",
+      "title": "Sequential digital cognitive screening and plasma biomarkers for detection of Alzheimer’s disease",
+      "summary": "Nature Aging, Published online: 27 November 2026; doi:10.1038/s43587-026-01290-0Researchers tested a sequential triaging approach that combined digital cognitive assessments and blood tests for the detection of Alzheimer’s disease. They found these t",
+      "date": "1 Ara 2026",
+      "dv": 20261201,
+      "cat": [
+        "longevity"
+      ],
+      "viral": 65,
+      "tiktok": "10K-40K",
+      "factStatus": "verified",
+      "tags": [
+        "aging",
+        "alzheimer"
+      ],
+      "url": "https://www.nature.com/articles/s43587-026-01290-0"
+    },
+    {
+      "id": "nature_2_417",
+      "source": "nature",
+      "title": "Age-related impairment of oncogenic surveillance promotes liver tumor initiation",
+      "summary": "Nature Aging, Published online: 26 November 2026; doi:10.1038/s43587-026-01275-zUsing a mouse model of oncogene-induced senescence in hepatocytes, Yan, Zhu and colleagues report that aging weakens senescence immunosurveillance, enabling liver tumors ",
+      "date": "1 Ara 2026",
+      "dv": 20261201,
+      "cat": [
+        "longevity"
+      ],
+      "viral": 74,
+      "tiktok": "20K-80K",
+      "factStatus": "verified",
+      "tags": [
+        "aging"
+      ],
+      "url": "https://www.nature.com/articles/s43587-026-01275-z"
+    },
+    {
+      "id": "nature_3_9648",
+      "source": "nature",
+      "title": "Bone force loading extends lifespan in mice",
+      "summary": "Nature Aging, Published online: 25 November 2026; doi:10.1038/s43587-026-01303-yBone force loading extends lifespan in mice",
+      "date": "1 Ara 2026",
+      "dv": 20261201,
+      "cat": [
+        "longevity"
+      ],
+      "viral": 72,
+      "tiktok": "20K-80K",
+      "factStatus": "verified",
+      "tags": [
+        "aging"
+      ],
+      "url": "https://www.nature.com/articles/s43587-026-01303-y"
+    },
+    {
+      "id": "nature_4_677",
+      "source": "nature",
+      "title": "Author Correction: m6A epitranscriptomic regulation of tissue homeostasis during primate aging",
+      "summary": "Nature Aging, Published online: 20 November 2026; doi:10.1038/s43587-026-01298-6Author Correction: m6A epitranscriptomic regulation of tissue homeostasis during primate aging",
+      "date": "1 Ara 2026",
+      "dv": 20261201,
+      "cat": [
+        "longevity"
+      ],
+      "viral": 52,
+      "tiktok": "5K-20K",
+      "factStatus": "verified",
+      "tags": [
+        "aging"
+      ],
+      "url": "https://www.nature.com/articles/s43587-026-01298-6"
+    },
+    {
+      "id": "nature_5_4997",
+      "source": "nature",
+      "title": "Author Correction: ZDHHC11-mediated palmitoylation alleviates chondrocyte senescence and serves as a therapeutic target for osteoarthritis",
+      "summary": "Nature Aging, Published online: 18 November 2026; doi:10.1038/s43587-026-01299-5Author Correction: ZDHHC11-mediated palmitoylation alleviates chondrocyte senescence and serves as a therapeutic target for osteoarthritis",
+      "date": "1 Ara 2026",
+      "dv": 20261201,
+      "cat": [
+        "longevity"
+      ],
+      "viral": 52,
+      "tiktok": "5K-20K",
+      "factStatus": "verified",
+      "tags": [
+        "aging"
+      ],
+      "url": "https://www.nature.com/articles/s43587-026-01299-5"
+    },
+    {
+      "id": "nature_6_2461",
+      "source": "nature",
+      "title": "Comparing plasma p-tau217 and plasma p-tau217/Aβ42 with CSF biomarkers for assessing Alzheimer’s disease pathology",
+      "summary": "Nature Aging, Published online: 18 November 2026; doi:10.1038/s43587-026-01259-zBlood tests for Alzheimer’s disease, including regulatory authorized p-tau217 and p-tau217/AB42, are accessible and cost-effective diagnostic tools. This study shows that",
+      "date": "1 Ara 2026",
+      "dv": 20261201,
+      "cat": [
+        "longevity"
+      ],
+      "viral": 65,
+      "tiktok": "10K-40K",
+      "factStatus": "verified",
+      "tags": [
+        "aging",
+        "alzheimer"
+      ],
+      "url": "https://www.nature.com/articles/s43587-026-01259-z"
+    },
+    {
+      "id": "nature_7_6590",
+      "source": "nature",
+      "title": "Aged natural killer cells get back into shape",
+      "summary": "Nature Aging, Published online: 17 November 2026; doi:10.1038/s43587-026-01288-8Aging natural killer (NK) cells might retain their killing machinery yet struggle to deploy it. Liu and colleagues now link this defect to retinoid-associated lipid remod",
+      "date": "1 Ara 2026",
+      "dv": 20261201,
+      "cat": [
+        "longevity"
+      ],
+      "viral": 62,
+      "tiktok": "10K-40K",
+      "factStatus": "verified",
+      "tags": [
+        "aging"
+      ],
+      "url": "https://www.nature.com/articles/s43587-026-01288-8"
+    },
+    {
+      "id": "lifespan_0_9323",
       "source": "lifespan",
       "title": "Preventing Blindness by Targeting Inflammation",
-      "summary": "In a mouse model, researchers have discovered how uveitis, a common source of blindness, is caused by an inflammatory cytokine in the eye. Where [&#8230;]",
+      "summary": "In a mouse model, researchers have discovered how uveitis, a common source of blindness, is caused by an inflammatory cytokine in [&#8230;]",
       "date": "30 Kas 2026",
       "dv": 20261130,
       "cat": [
@@ -21,7 +167,25 @@
       "url": "https://lifespan.io/preventing-blindness-by-targeting-inflammation/"
     },
     {
-      "id": "mit_0_7710",
+      "id": "singularity_0_7113",
+      "source": "singularity",
+      "title": "Scientists Wired a Digital Fruit Fly Brain to a Body and Took It for a Walk",
+      "summary": "The work could help explain how animals move so deftly and, in turn, prove useful for engineers designing robots. The post Scientists Wired a Digital Fruit Fly Brain to a Body and Took It for a Walk appeared first on SingularityHub.",
+      "date": "30 Kas 2026",
+      "dv": 20261130,
+      "cat": [
+        "ai"
+      ],
+      "viral": 82,
+      "tiktok": "50K-200K",
+      "factStatus": "verified",
+      "tags": [
+        "bilim"
+      ],
+      "url": "https://singularityhub.com/2026/11/30/scientists-wired-a-digital-fruit-fly-brain-to-a-body-and-took-it-for-a-walk/"
+    },
+    {
+      "id": "mit_0_6158",
       "source": "mit",
       "title": "AI has helped crack the No. 1 problem in math. What now?",
       "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of",
@@ -39,7 +203,7 @@
       "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"
     },
     {
-      "id": "mit_1_8348",
+      "id": "mit_1_9783",
       "source": "mit",
       "title": "Here’s what you need to know about AI’s potential threat to encryption",
       "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical b",
@@ -57,7 +221,7 @@
       "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/"
     },
     {
-      "id": "mit_2_293",
+      "id": "mit_2_4919",
       "source": "mit",
       "title": "The Download: AI’s prediction revolution and Starlink’s Iran controversy",
       "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI learns from us. How can we learn from AI? In this excerpt from their new book, The Prediction Rev",
@@ -75,7 +239,7 @@
       "url": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/"
     },
     {
-      "id": "mit_3_2585",
+      "id": "mit_3_3570",
       "source": "mit",
       "title": "Greater Zurich: A frontier lab for physical AI",
       "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recogni",
@@ -93,7 +257,7 @@
       "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/"
     },
     {
-      "id": "mit_4_4125",
+      "id": "mit_4_9554",
       "source": "mit",
       "title": "AI learns from us. How can we learn from AI?",
       "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future o",
@@ -111,7 +275,7 @@
       "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/"
     },
     {
-      "id": "longevity_0_1650",
+      "id": "longevity_0_8313",
       "source": "longevity",
       "title": "Leqembi makes at-home Alzheimer’s treatment possible in Japan",
       "summary": "The first anti-amyloid treatment in Japan you can give yourself launched this month. Convenience is the pitch, and access is the real prize. Eisai and Biogen have launched the subcutaneous version of Leqembi in Japan. It is an autoinjector pen that p",
@@ -129,7 +293,7 @@
       "url": "https://longevity.technology/news/leqembi-makes-at-home-alzheimers-treatment-possible-in-japan/"
     },
     {
-      "id": "longevity_1_7859",
+      "id": "longevity_1_634",
       "source": "longevity",
       "title": "Choosing not to die: OpenAI’s Brockman and the 18-month horizon",
       "summary": "AI will soon make death a choice, says OpenAI’s president – and the tech chorus agrees. Geroscience, and Aeschylus, beg to differ. Death, it seems, is going optional. Speaking at WSJ Tech in Napa earlier this month, OpenAI cofounder and president Gre",
@@ -147,7 +311,7 @@
       "url": "https://longevity.technology/news/choosing-not-to-die-openais-brockman-and-the-18-month-horizon/"
     },
     {
-      "id": "longevity_2_1102",
+      "id": "longevity_2_5497",
       "source": "longevity",
       "title": "KeifeRx talks up a skin gel for dementia in DC",
       "summary": "A Georgetown spinout used a Washington summit to spotlight a brain drug in gel form, built to help cells clear their own waste. A 20-minute conversation at a lunch event in Washington, DC put a small biotech in front of roughly 150 people. The compan",
@@ -165,7 +329,7 @@
       "url": "https://longevity.technology/news/keiferx-talks-up-a-skin-gel-for-dementia-in-dc/"
     },
     {
-      "id": "longevity_3_6134",
+      "id": "longevity_3_8225",
       "source": "longevity",
       "title": "EktaH takes aim at post-Ozempic weight regain by targeting taste",
       "summary": "EktaH’s NKS-3 wakes up the tongue’s own fullness sensors. The goal is keeping pounds off after GLP-1 drugs stop, without another injection. Millions of people lose weight on GLP-1 drugs like semaglutide. Then they stop, and much of it comes back. The",
@@ -183,7 +347,7 @@
       "url": "https://longevity.technology/news/ektah-takes-aim-at-post-ozempic-weight-regain-by-targeting-taste/"
     },
     {
-      "id": "longevity_4_6705",
+      "id": "longevity_4_9941",
       "source": "longevity",
       "title": "Sky Labs expands CART O2 supply deal to include monitoring display",
       "summary": "South Korean medtech company Sky Labs has extended its supply contract for CART O2, a ring-type oxygen saturation monitor, through December 2026, adding a display for real-time measurement monitoring. The post Sky Labs expands CART O2 supply deal to ",
@@ -201,7 +365,7 @@
       "url": "https://longevity.technology/news/sky-labs-expands-cart-o2-supply-deal-to-include-monitoring-display/"
     },
     {
-      "id": "longevity_5_5376",
+      "id": "longevity_5_9531",
       "source": "longevity",
       "title": "Annovis gains FDA agreement on buntanetap safety data pooling",
       "summary": "Annovis Bio has received FDA agreement on its plan to combine safety data from four clinical studies of buntanetap, an investigational treatment for Alzheimer’s disease and Parkinson’s disease, to support a planned New Drug Application (NDA). The pos",
@@ -221,7 +385,7 @@
       "url": "https://longevity.technology/news/annovis-gains-fda-agreement-on-buntanetap-safety-data-pooling/"
     },
     {
-      "id": "longevity_6_101",
+      "id": "longevity_6_2153",
       "source": "longevity",
       "title": "Rznomics plans to expand RNA therapies into new diseases",
       "summary": "Rznomics plans to expand its RNA editing technology into additional disease areas and pursue further licensing opportunities as it advances its clinical and research pipeline. The post Rznomics plans to expand RNA therapies into new diseases appeared",
@@ -239,7 +403,7 @@
       "url": "https://longevity.technology/news/rznomics-plans-to-expand-rna-therapies-into-new-diseases/"
     },
     {
-      "id": "longevity_7_2223",
+      "id": "longevity_7_9108",
       "source": "longevity",
       "title": "Boan Biotech advances dual-target antibody into human trials",
       "summary": "Boan Biotech has enrolled the first participant in a Phase I/IIa clinical trial of BA2201, a long-acting bispecific antibody targeting TL1A and IL-23, in China. The post Boan Biotech advances dual-target antibody into human trials appeared first on L",
@@ -257,153 +421,7 @@
       "url": "https://longevity.technology/news/boan-biotech-advances-dual-target-antibody-into-human-trials/"
     },
     {
-      "id": "nature_0_8503",
-      "source": "nature",
-      "title": "Decoding the role of cellular senescence in wounds",
-      "summary": "Nature Aging, Published online: 27 November 2026; doi:10.1038/s43587-026-01294-wStudies that involve the direct manipulation of senescent cells, either by addition or elimination, in wound models have yielded conflicting results. This inconsistency p",
-      "date": "30 Kas 2026",
-      "dv": 20261130,
-      "cat": [
-        "longevity"
-      ],
-      "viral": 52,
-      "tiktok": "5K-20K",
-      "factStatus": "verified",
-      "tags": [
-        "aging"
-      ],
-      "url": "https://www.nature.com/articles/s43587-026-01294-w"
-    },
-    {
-      "id": "nature_1_1049",
-      "source": "nature",
-      "title": "Sequential digital cognitive screening and plasma biomarkers for detection of Alzheimer’s disease",
-      "summary": "Nature Aging, Published online: 27 November 2026; doi:10.1038/s43587-026-01290-0Researchers tested a sequential triaging approach that combined digital cognitive assessments and blood tests for the detection of Alzheimer’s disease. They found these t",
-      "date": "30 Kas 2026",
-      "dv": 20261130,
-      "cat": [
-        "longevity"
-      ],
-      "viral": 65,
-      "tiktok": "10K-40K",
-      "factStatus": "verified",
-      "tags": [
-        "aging",
-        "alzheimer"
-      ],
-      "url": "https://www.nature.com/articles/s43587-026-01290-0"
-    },
-    {
-      "id": "nature_2_8246",
-      "source": "nature",
-      "title": "Age-related impairment of oncogenic surveillance promotes liver tumor initiation",
-      "summary": "Nature Aging, Published online: 26 November 2026; doi:10.1038/s43587-026-01275-zUsing a mouse model of oncogene-induced senescence in hepatocytes, Yan, Zhu and colleagues report that aging weakens senescence immunosurveillance, enabling liver tumors ",
-      "date": "30 Kas 2026",
-      "dv": 20261130,
-      "cat": [
-        "longevity"
-      ],
-      "viral": 74,
-      "tiktok": "20K-80K",
-      "factStatus": "verified",
-      "tags": [
-        "aging"
-      ],
-      "url": "https://www.nature.com/articles/s43587-026-01275-z"
-    },
-    {
-      "id": "nature_3_9048",
-      "source": "nature",
-      "title": "Bone force loading extends lifespan in mice",
-      "summary": "Nature Aging, Published online: 25 November 2026; doi:10.1038/s43587-026-01303-yBone force loading extends lifespan in mice",
-      "date": "30 Kas 2026",
-      "dv": 20261130,
-      "cat": [
-        "longevity"
-      ],
-      "viral": 72,
-      "tiktok": "20K-80K",
-      "factStatus": "verified",
-      "tags": [
-        "aging"
-      ],
-      "url": "https://www.nature.com/articles/s43587-026-01303-y"
-    },
-    {
-      "id": "nature_4_2426",
-      "source": "nature",
-      "title": "Author Correction: m6A epitranscriptomic regulation of tissue homeostasis during primate aging",
-      "summary": "Nature Aging, Published online: 20 November 2026; doi:10.1038/s43587-026-01298-6Author Correction: m6A epitranscriptomic regulation of tissue homeostasis during primate aging",
-      "date": "30 Kas 2026",
-      "dv": 20261130,
-      "cat": [
-        "longevity"
-      ],
-      "viral": 52,
-      "tiktok": "5K-20K",
-      "factStatus": "verified",
-      "tags": [
-        "aging"
-      ],
-      "url": "https://www.nature.com/articles/s43587-026-01298-6"
-    },
-    {
-      "id": "nature_5_3822",
-      "source": "nature",
-      "title": "Author Correction: ZDHHC11-mediated palmitoylation alleviates chondrocyte senescence and serves as a therapeutic target for osteoarthritis",
-      "summary": "Nature Aging, Published online: 18 November 2026; doi:10.1038/s43587-026-01299-5Author Correction: ZDHHC11-mediated palmitoylation alleviates chondrocyte senescence and serves as a therapeutic target for osteoarthritis",
-      "date": "30 Kas 2026",
-      "dv": 20261130,
-      "cat": [
-        "longevity"
-      ],
-      "viral": 52,
-      "tiktok": "5K-20K",
-      "factStatus": "verified",
-      "tags": [
-        "aging"
-      ],
-      "url": "https://www.nature.com/articles/s43587-026-01299-5"
-    },
-    {
-      "id": "nature_6_8949",
-      "source": "nature",
-      "title": "Comparing plasma p-tau217 and plasma p-tau217/Aβ42 with CSF biomarkers for assessing Alzheimer’s disease pathology",
-      "summary": "Nature Aging, Published online: 18 November 2026; doi:10.1038/s43587-026-01259-zBlood tests for Alzheimer’s disease, including regulatory authorized p-tau217 and p-tau217/AB42, are accessible and cost-effective diagnostic tools. This study shows that",
-      "date": "30 Kas 2026",
-      "dv": 20261130,
-      "cat": [
-        "longevity"
-      ],
-      "viral": 65,
-      "tiktok": "10K-40K",
-      "factStatus": "verified",
-      "tags": [
-        "aging",
-        "alzheimer"
-      ],
-      "url": "https://www.nature.com/articles/s43587-026-01259-z"
-    },
-    {
-      "id": "nature_7_5644",
-      "source": "nature",
-      "title": "Aged natural killer cells get back into shape",
-      "summary": "Nature Aging, Published online: 17 November 2026; doi:10.1038/s43587-026-01288-8Aging natural killer (NK) cells might retain their killing machinery yet struggle to deploy it. Liu and colleagues now link this defect to retinoid-associated lipid remod",
-      "date": "30 Kas 2026",
-      "dv": 20261130,
-      "cat": [
-        "longevity"
-      ],
-      "viral": 62,
-      "tiktok": "10K-40K",
-      "factStatus": "verified",
-      "tags": [
-        "aging"
-      ],
-      "url": "https://www.nature.com/articles/s43587-026-01288-8"
-    },
-    {
-      "id": "webrazzi_0_3879",
+      "id": "webrazzi_0_5259",
       "source": "webrazzi",
       "title": "Ziina, 500 milyon doları aşan değerleme üzerinden 52 milyon dolar yatırım aldı",
       "summary": "Fintech girişimi Ziina, 52 milyon dolar yatırım aldı. Şirketin 52 milyon dolarlık yatırım turuna Altos Ventures ve Spice Expeditions ortaklaşa liderlik etti. Birleşik Arap Emirlikleri merkezli Ziina'n...",
@@ -421,7 +439,7 @@
       "url": "https://webrazzi.com/2026/11/30/ziina-500-milyon-dolari-asan-degerleme-uzerinden-52-milyon-dolar-yatirim-aldi/"
     },
     {
-      "id": "webrazzi_1_4360",
+      "id": "webrazzi_1_7282",
       "source": "webrazzi",
       "title": "Amazon, Nvidia'ya rakip olmak için yapay zeka çiplerini diğer şirketlere satmaya hazırlanıyor",
       "summary": "Amazon, yapay zeka çipleri pazarında Nvidia ile rekabetini yeni bir aşamaya taşımaya hazırlanıyor. Şirket, bugüne kadar Amazon Web Services (AWS) veri merkezlerinde kullanılan Trainium adlı yapay zeka...",
@@ -439,7 +457,7 @@
       "url": "https://webrazzi.com/2026/11/30/amazon-nvidiaya-rakip-olmak-icin-yapay-zeka-ciplerini-diger-sirketlere-satmaya-hazirlaniyor/"
     },
     {
-      "id": "webrazzi_2_2071",
+      "id": "webrazzi_2_1816",
       "source": "webrazzi",
       "title": "Workup Gaming'in 4. döneminden mezun olan 6 girişim",
       "summary": "Türkiye İş Bankası'nın ana destekçisi olduğu Workup Girişimcilik Programı kapsamında, INVEXEN partnerliğinde yürütülen Workup Gaming'in 4. dönemi sona erdi. Çevrimiçi düzenlenen Demo Day etkinliğinde,...",
@@ -457,7 +475,7 @@
       "url": "https://webrazzi.com/2026/11/30/workup-gaming-in-4-doneminden-mezun-olan-6-girisim/"
     },
     {
-      "id": "webrazzi_3_1549",
+      "id": "webrazzi_3_4020",
       "source": "webrazzi",
       "title": "Müthiş Psikoloji, 5 milyon dolar değerleme üzerinden 150 bin dolar yatırım aldı",
       "summary": "Sağlık girişimi Müthiş Psikoloji, 5 milyon dolar değerleme üzerinden 150 bin dolar yatırım aldı. İstanbul merkezli şirketin 150 bin dolarlık yatırım turu Klinik Psikolog ve melek yatırımcı Ahmet Gönül...",
@@ -475,7 +493,7 @@
       "url": "https://webrazzi.com/2026/11/30/muthis-psikoloji-5-milyon-dolar-degerleme-uzerinden-150-bin-dolar-yatirim-aldi/"
     },
     {
-      "id": "webrazzi_4_6594",
+      "id": "webrazzi_4_1977",
       "source": "webrazzi",
       "title": "OpenAI, Apple'a karşı dava açtı: Ticari sır hırsızlığı ve tedarikçilere baskı suçlaması",
       "summary": "OpenAI, Apple'ın temmuz ayında açtığı ticari sır hırsızlığı davasına karşılık verdi. Şirket, Apple'ın kendisine ait gizli bilgileri ele geçirdiğini, donanım tedarikçilerine baskı uyguladığını ve çalış...",
@@ -493,7 +511,7 @@
       "url": "https://webrazzi.com/2026/11/30/openai-apple-a-karsi-dava-acti-ticari-sir-hirsizligi-ve-tedarikcilere-baski-suclamasi/"
     },
     {
-      "id": "webrazzi_5_3026",
+      "id": "webrazzi_5_5177",
       "source": "webrazzi",
       "title": "Anthropic, Claude'un çalışmaları kasıtlı olarak sabote ettiği iddialarını reddetti",
       "summary": "Anthropic, yapay zeka modeli Claude’un kullanıcıların çalışmalarını kasıtlı olarak sabote edecek şekilde eğitildiği iddialarını reddediyor. Şirketin iletişim ekibinden Edwin Arbus, X hesabında yaptığı...",
@@ -511,7 +529,7 @@
       "url": "https://webrazzi.com/2026/11/30/anthropic-claude-un-calismalari-kasitli-olarak-sabote-ettigi-iddialarini-reddetti/"
     },
     {
-      "id": "webrazzi_6_2364",
+      "id": "webrazzi_6_3072",
       "source": "webrazzi",
       "title": "Mobil oyun stüdyosu Noktune, 400 bin dolar yatırım aldı",
       "summary": "Mobil oyun stüdyosu Noktune, 400 bin dolar yatırım aldı. İstanbul merkezli şirketin 400 bin dolarlık tohum öncesi (pre-seed) yatırım turuna katılan yatırımcıların isimleri açıklanmadı.2025 yılında kur...",
@@ -529,7 +547,7 @@
       "url": "https://webrazzi.com/2026/11/30/mobil-oyun-studyosu-noktune-400-bin-dolar-yatirim-aldi/"
     },
     {
-      "id": "webrazzi_7_7598",
+      "id": "webrazzi_7_43",
       "source": "webrazzi",
       "title": "Yeniden kullanılabilir roket ve roket motoru geliştiren Astrobase, 75 milyon dolar yatırım aldı",
       "summary": "Yeniden kullanılabilir roket ve roket motoru geliştiren Astrobase, 75 milyon dolar yatırım aldı. Şirketin 75 milyon dolarlık A serisi yatırım turuna Peak XV Partners liderlik etti. Hindistan merkezli ...",
@@ -547,7 +565,7 @@
       "url": "https://webrazzi.com/2026/11/30/yeniden-kullanilabilir-roket-ve-roket-motoru-gelistiren-astrobase-75-milyon-dolar-yatirim-aldi/"
     },
     {
-      "id": "webrazzi_8_8202",
+      "id": "webrazzi_8_7842",
       "source": "webrazzi",
       "title": "Webrazzi Fintech 2026'nın erken kayıt indirimli biletleri için son 2 gün!",
       "summary": "Türkiye'nin lider fintech konferansı Webrazzi Fintech, 9 Aralık 2026’da, Wyndham Grand İstanbul Levent'te gerçekleşecek. Webrazzi'nin 20. yılında düzenlenecek konferans, finans sektörünü yeniden şekil...",
@@ -565,7 +583,7 @@
       "url": "https://webrazzi.com/2026/11/30/webrazzi-fintech-2026nin-erken-kayit-indirimli-biletleri-icin-son-2-gun/"
     },
     {
-      "id": "webrazzi_9_1799",
+      "id": "webrazzi_9_3767",
       "source": "webrazzi",
       "title": "Lovable ve Replit'in rakibi yapay zeka girişimi Rocket kapanıyor",
       "summary": "Yapay zeka destekli uygulama geliştirme araçları pazarında faaliyet gösteren girişimler arasındaki rekabet sürerken Hindistan merkezli Rocket faaliyetlerini sonlandırma kararı aldı. Lovable ve Replit'...",
@@ -583,7 +601,7 @@
       "url": "https://webrazzi.com/2026/11/30/lovable-ve-replit-in-rakibi-yapay-zeka-girisimi-rocket-kapaniyor/"
     },
     {
-      "id": "ieee_0_1093",
+      "id": "ieee_0_6972",
       "source": "ieee",
       "title": "Our 10 Favorite DIY Hands On Projects, 2026 Edition",
       "summary": "It’s time to give you all another peek behind the curtain here at IEEE Spectrum. Back in 2022, I published a roundup of the most popular Hands On projects from the previous five years. This was pretty easy to do: I reached into the bowels of our web ",
@@ -601,7 +619,7 @@
       "url": "https://spectrum.ieee.org/hands-on-diy-2678501503"
     },
     {
-      "id": "ieee_1_4928",
+      "id": "ieee_1_8371",
       "source": "ieee",
       "title": "Poetry for Engineers: Prompt Engineering for Odysseus",
       "summary": "I. Odysseus asks the oracle:Shortest route to Ithaca?Avoid Cyclops.Avoid Sirens.Prefer ferries with Wi-Fi.The oracle thinks for three seconds:Recalculating...Thinking...Would you like a more scenic route?II. Odysseus tries again:Tell me what lies bey",
@@ -619,10 +637,10 @@
       "url": "https://spectrum.ieee.org/poetry-for-engineers-odysseus"
     },
     {
-      "id": "lifespan_1_2787",
+      "id": "lifespan_1_5296",
       "source": "lifespan",
       "title": "Nasal mRNA Improves Cognition in Aging and Alzheimer’s Mice",
-      "summary": "Scientists have tested the delivery of a neuron-boosting molecule into mouse brains via a nasal route. The treatment reversed age-related cognitive decline and prevented Alzheimer’s symptoms [1]. [&#8230;]",
+      "summary": "Scientists have tested the delivery of a neuron-boosting molecule into mouse brains via a nasal route. The treatment reversed age-related cognitive decline and prevented Alzheimer’s symptoms [1]. On the nose Memory depends in part [&#8230;]",
       "date": "27 Kas 2026",
       "dv": 20261127,
       "cat": [
@@ -638,7 +656,7 @@
       "url": "https://lifespan.io/nasal-mrna-improves-cognition-in-aging-and-alzheimers-mice/"
     },
     {
-      "id": "singularity_0_163",
+      "id": "singularity_1_2959",
       "source": "singularity",
       "title": "A New Way to Extract Oxygen From Lunar Soil Could Support Bases on the Moon",
       "summary": "A common technique used to make computer chips could to liberate oxygen from regolith with less energy. The post A New Way to Extract Oxygen From Lunar Soil Could Support Bases on the Moon appeared first on SingularityHub.",
@@ -656,7 +674,7 @@
       "url": "https://singularityhub.com/2026/11/27/a-new-way-to-extract-oxygen-from-lunar-soil-could-support-bases-on-the-moon/"
     },
     {
-      "id": "mit_5_3465",
+      "id": "mit_5_8897",
       "source": "mit",
       "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
       "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Our 2027 Innovators Under 35 competition is now open Every year, MIT Technology Review honors 35 of ",
@@ -674,7 +692,7 @@
       "url": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/"
     },
     {
-      "id": "mit_6_5675",
+      "id": "mit_6_5886",
       "source": "mit",
       "title": "Our 2027 Innovators Under 35 competition is now open",
       "summary": "Every year, the editors at MIT Technology Review select 35 of the world’s top young scientists, entrepreneurs, and inventors to honor as our newest class of Innovators Under 35. And starting today, our 2027 competition is officially open for nominati",
@@ -692,7 +710,7 @@
       "url": "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/"
     },
     {
-      "id": "mit_7_4677",
+      "id": "mit_7_4422",
       "source": "mit",
       "title": "How cutting-edge prosthetics can help probe the human mind",
       "summary": "Over the last few weeks, I’ve been talking to Alexander (Avi) Davidson. There are a lot of remarkable things about Avi. He sustained a horrific injury as a teenager, which left him paralyzed and without a left hand. Today, he uses his own experience ",
@@ -710,7 +728,7 @@
       "url": "https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/"
     },
     {
-      "id": "longevity_8_8072",
+      "id": "longevity_8_2754",
       "source": "longevity",
       "title": "C2N’s new blood test counts six amyloid variants",
       "summary": "C2N Diagnostics launched a research-use plasma assay that measures six amyloid beta fragments from a single blood sample. Six versions of the same protein fragment, measured from one tube of blood. That is what C2N Diagnostics launched on 17 November",
@@ -728,7 +746,7 @@
       "url": "https://longevity.technology/news/c2ns-new-blood-test-counts-six-amyloid-variants/"
     },
     {
-      "id": "longevity_9_7556",
+      "id": "longevity_9_325",
       "source": "longevity",
       "title": "Annovis Alzheimer’s pill clears a second safety check in Phase 3",
       "summary": "An independent board told Annovis to keep DUET-AD running unchanged, with 6-month results due in March 2027. Outside reviewers have now examined the safety data from Annovis Bio’s Alzheimer’s trial twice, and they gave the same answer both times: car",
@@ -746,7 +764,7 @@
       "url": "https://longevity.technology/news/annovis-alzheimers-pill-clears-a-second-safety-check-in-phase-3/"
     },
     {
-      "id": "longevity_10_966",
+      "id": "longevity_10_3061",
       "source": "longevity",
       "title": "NAD+ booster tested in rare mitochondrial disease",
       "summary": "A small Cambridge study of eight adults found high-dose Niagen well tolerated, with early signals in one subgroup. Eight adults with a rare inherited energy disorder took high doses of a popular NAD+ booster for four weeks, and a team at the Universi",
@@ -764,7 +782,7 @@
       "url": "https://longevity.technology/news/nad-booster-tested-in-rare-mitochondrial-disease/"
     },
     {
-      "id": "longevity_11_1994",
+      "id": "longevity_11_6698",
       "source": "longevity",
       "title": "A rulebook for China’s longevity clinics, from assessment to IV drip",
       "summary": "TimePie and Frost &#38; Sullivan’s 2026 guide maps how China plans to build its longevity clinic sector, and the evidence rules to govern it. You could imagine a version of this report written by a sales team. It would lead with market size, list eve",
@@ -782,7 +800,7 @@
       "url": "https://longevity.technology/news/a-rulebook-for-chinas-longevity-clinics-from-assessment-to-iv-drip/"
     },
     {
-      "id": "longevity_12_5446",
+      "id": "longevity_12_4191",
       "source": "longevity",
       "title": "Wave Life Sciences to present at two December investor conferences",
       "summary": "Wave Life Sciences CEO Paul Bolno is scheduled to participate in two investor conferences in December 2026, where he will discuss the clinical-stage biotechnology company’s business with analysts. The post Wave Life Sciences to present at two Decembe",
@@ -800,7 +818,7 @@
       "url": "https://longevity.technology/news/wave-life-sciences-to-present-at-two-december-investor-conferences/"
     },
     {
-      "id": "longevity_13_184",
+      "id": "longevity_13_787",
       "source": "longevity",
       "title": "Tempus extends AstraZeneca oncology partnership to 2031",
       "summary": "Tempus AI has extended its strategic oncology collaboration with AstraZeneca for five years, with the renewed agreement running from January 1, 2027, through December 31, 2031. The post Tempus extends AstraZeneca oncology partnership to 2031 appeared",
@@ -819,7 +837,7 @@
       "url": "https://longevity.technology/news/tempus-extends-astrazeneca-oncology-partnership-to-2031/"
     },
     {
-      "id": "longevity_14_5030",
+      "id": "longevity_14_3679",
       "source": "longevity",
       "title": "Imaginostics explores MRI technology partnership with Siemens",
       "summary": "Imaginostics has signed a non-binding memorandum of understanding (MOU) with Siemens Healthineers to explore technical and commercial pathways for integrating its quantitative vascular MRI technology with compatible MAGNETOM systems. The post Imagino",
@@ -837,7 +855,7 @@
       "url": "https://longevity.technology/news/imaginostics-explores-mri-technology-partnership-with-siemens/"
     },
     {
-      "id": "ieee_2_4441",
+      "id": "ieee_2_5924",
       "source": "ieee",
       "title": "This ER Doctor Became a Hospital’s First Clinical AI Engineer",
       "summary": "When Boston Children’s Hospital posted a job listing for a prompt engineer in 2023, Dinesh Rai decided to apply. He didn’t expect to get the job.At the time, prompt engineering was being touted as one of the hot new jobs created by generative AI. Com",
@@ -855,7 +873,7 @@
       "url": "https://spectrum.ieee.org/clinical-ai-engineer-dinesh-rai"
     },
     {
-      "id": "webrazzi_10_1326",
+      "id": "webrazzi_10_9224",
       "source": "webrazzi",
       "title": "Paribu, hisse senedi işlemlerine aracılık için SPK'dan izin aldı",
       "summary": "Kripto varlık platformu Paribu'nun Borsa İstanbul ve ABD borsalarında hisse senedi alım satımı sunma planında yeni bir adım atıldı. Sermaye Piyasası Kurulu (SPK), Paribu Yatırım Menkul Değerler AŞ'nin...",
@@ -873,7 +891,7 @@
       "url": "https://webrazzi.com/2026/11/27/paribu-hisse-senedi-islemlerine-aracilik-icin-spkdan-izin-aldi/"
     },
     {
-      "id": "webrazzi_11_6757",
+      "id": "webrazzi_11_8630",
       "source": "webrazzi",
       "title": "Yapay Zeka Gündemi #70",
       "summary": "Bu hafta yapay zeka dünyasında gelişmiş modellerin kontrolü, bilimsel araştırmalarda yapay zeka kullanımı ve şirketlerin yeni ürünleri dikkat çekti. Anthropic ve OpenAI'ın matematik alanındaki çalışma...",
@@ -891,7 +909,7 @@
       "url": "https://webrazzi.com/2026/11/27/yapay-zeka-gundemi-70/"
     },
     {
-      "id": "webrazzi_12_2461",
+      "id": "webrazzi_12_2706",
       "source": "webrazzi",
       "title": "SAP, en az 10 bin çalışanını işten çıkarabilir",
       "summary": "Yapay zeka teknolojilerinin şirketlerin çalışma biçimini değiştirmesi, iş gücü planlarını da etkiliyor. Şirketler yeni teknolojilere uyum sağlamak için farklı adımlar atarken Almanya merkezli yazılım ...",
@@ -909,7 +927,7 @@
       "url": "https://webrazzi.com/2026/11/27/sap-en-az-10-bin-calisanini-isten-cikarabilir/"
     },
     {
-      "id": "webrazzi_13_9816",
+      "id": "webrazzi_13_8147",
       "source": "webrazzi",
       "title": "Teknolojiyi işin, insanı dönüşümün merkezine koyan yaklaşım: LC Waikiki Dijital Teknolojiler ve Yapay Zeka Okulu [Sponsorlu İçerik]",
       "summary": "Yapay zeka, veri ve dijital teknolojiler... Artık yalnızca belirli uzmanlık alanlarının değil, iş dünyasının ortak gündemi. Bu değişim, şirketlerin teknoloji yatırımları kadar çalışanlarını yeni yetki...",
@@ -927,7 +945,7 @@
       "url": "https://webrazzi.com/2026/11/27/teknolojiyi-isin-insani-donusumun-merkezine-koyan-yaklasim-lc-waikiki-dijital-teknolojiler-ve-yapay-zeka-okulu/"
     },
     {
-      "id": "webrazzi_14_8949",
+      "id": "webrazzi_14_2896",
       "source": "webrazzi",
       "title": "Yapay zeka destekli tıbbi görüntüleme girişimi Imagen, 100 milyon doların üzerinde yatırım aldı",
       "summary": "Yapay zeka destekli tıbbi görüntüleme ve radyoloji hizmetleri sunan Imagen, 100 milyon doların üzerinde yatırım aldı. ABD merkezli şirketin yatırım turuna Imagen Technologies'in mevcut yatırımcılarını...",
@@ -945,10 +963,10 @@
       "url": "https://webrazzi.com/2026/11/27/yapay-zeka-destekli-tibbi-goruntuleme-girisimi-imagen-100-milyon-dolarin-uzerinde-yatirim-aldi/"
     },
     {
-      "id": "lifespan_2_7416",
+      "id": "lifespan_2_1629",
       "source": "lifespan",
       "title": "One Method of Increasing NAD+ Harms Bone in Mice",
-      "summary": "Researchers have found that blocking CD38, a technique to increase NAD+ levels, decreases bone thickness as mice get older. Depleting the depletor NAD+ levels in multiple [&#8230;]",
+      "summary": "Researchers have found that blocking CD38, a technique to increase NAD+ levels, decreases bone thickness as mice get older. Depleting the depletor NAD+ levels in multiple tissues decrease with age, and increasing this vital [&#8230;]",
       "date": "26 Kas 2026",
       "dv": 20261126,
       "cat": [
@@ -963,7 +981,7 @@
       "url": "https://lifespan.io/one-method-of-increasing-nad-harms-bone-in-mice/"
     },
     {
-      "id": "singularity_1_5924",
+      "id": "singularity_2_1384",
       "source": "singularity",
       "title": "Scientists Gave AI a ‘Stroke’ to Map Its Language Circuits",
       "summary": "Deliberately damaged large language models showed speech problems similar to stroke patients. The post Scientists Gave AI a ‘Stroke’ to Map Its Language Circuits appeared first on SingularityHub.",
@@ -981,7 +999,7 @@
       "url": "https://singularityhub.com/2026/11/26/scientists-gave-ai-a-stroke-to-map-its-language-circuits/"
     },
     {
-      "id": "mit_8_4558",
+      "id": "mit_8_2121",
       "source": "mit",
       "title": "The Download: Better bionic hands and AI’s natural-gas boom",
       "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The next generation of bionic hands is here—and they can feel Avi Davidson lost his left hand as a t",
@@ -999,7 +1017,7 @@
       "url": "https://www.technologyreview.com/2026/11/26/1149934/the-download-better-bionic-hands-ai-natural-gas-boom/"
     },
     {
-      "id": "mit_9_5153",
+      "id": "mit_9_6875",
       "source": "mit",
       "title": "The next generation of bionic hands is here—and they can feel",
       "summary": "Avi Davidson lost his left hand as a teenager. Since then, he’s cycled through a few prosthetics. But his latest is different—it’s wired up to nerves in the upper part of his forearm and allows him to feel pressure. For the first time in years, he ca",
@@ -1017,7 +1035,7 @@
       "url": "https://www.technologyreview.com/2026/11/26/1149923/the-next-generation-of-bionic-hands-is-here-and-they-can-feel/"
     },
     {
-      "id": "ieee_3_7394",
+      "id": "ieee_3_5776",
       "source": "ieee",
       "title": "How Engineers Designed a Mission to One of Jupiter’s Icy Moons",
       "summary": "On 3 December 2026, a 30.5-meter-wide space probe will slingshot past Earth, picking up the speed it needs to reach Jupiter in 2030. The Europa Clipper is designed to investigate Jupiter’s enigmatic moon Europa and look for places that could support ",
@@ -1035,10 +1053,10 @@
       "url": "https://spectrum.ieee.org/jupiter-europa-clipper-mission-jpl"
     },
     {
-      "id": "lifespan_3_3355",
+      "id": "lifespan_3_9410",
       "source": "lifespan",
       "title": "Chronic, Not Occasional, Loneliness Increases Dementia Risk",
-      "summary": "A new study that tracked over 1500 people who were at least 65 years old, and that lasted for almost 30 years, suggests that experiencing chronic loneliness increases the risk of developing dementia by 38%. The researchers didn’t observe this [&#8230",
+      "summary": "A new study that tracked over 1500 people who were at least 65 years old, and that lasted for almost 30 years, suggests that experiencing chronic [&#8230;]",
       "date": "25 Kas 2026",
       "dv": 20261125,
       "cat": [
@@ -1053,7 +1071,7 @@
       "url": "https://lifespan.io/chronic-not-occasional-loneliness-increases-dementia-risk/"
     },
     {
-      "id": "singularity_2_3066",
+      "id": "singularity_3_3180",
       "source": "singularity",
       "title": "This AI Tweaks LLM Neural Networks Like a Gene Editor",
       "summary": "OpenAI’s GPT-6 Astra looked at raw numbers behind neural networks to decipher what they do, repair faults, and write working AI models from scratch. The post This AI Tweaks LLM Neural Networks Like a Gene Editor appeared first on SingularityHub.",
@@ -1072,17 +1090,17 @@
       "url": "https://singularityhub.com/2026/11/25/this-ai-tweaks-llm-neural-networks-like-a-gene-editor/"
     },
     {
-      "id": "lifespan_4_8329",
+      "id": "lifespan_4_167",
       "source": "lifespan",
       "title": "Single-Dose Gene Therapy Lowers LDL Cholesterol in Monkeys",
-      "summary": "A new study tested a CRISPR-based gene editing therapy for lowering LDL cholesterol and triglycerides. After a single shot, the treated monkeys [&#8230;]",
+      "summary": "A new study tested a CRISPR-based gene editing therapy for lowering LDL cholesterol and triglycerides. After a single shot, the treated monkeys retained lower LDL levels for at least three years. Big, bad cholesterol Elevated LDL [&#8230;]",
       "date": "24 Kas 2026",
       "dv": 20261124,
       "cat": [
         "crispr"
       ],
-      "viral": 70,
-      "tiktok": "20K-80K",
+      "viral": 80,
+      "tiktok": "50K-200K",
       "factStatus": "verified",
       "tags": [
         "CRISPR",
@@ -1091,7 +1109,7 @@
       "url": "https://lifespan.io/single-dose-gene-therapy-lowers-ldl-cholesterol-in-monkeys/"
     },
     {
-      "id": "singularity_3_3157",
+      "id": "singularity_4_9169",
       "source": "singularity",
       "title": "FDA Set to Approve First CRISPR Therapy That Edits Genes Inside the Body",
       "summary": "The one-time treatment, lonvo-z, targets a genetic disorder that triggers painful and potentially dangerous swelling in the throat and elsewhere in the body. The post FDA Set to Approve First CRISPR Therapy That Edits Genes Inside the Body appeared f",
@@ -1110,7 +1128,7 @@
       "url": "https://singularityhub.com/2026/11/24/fda-set-to-approve-first-crispr-therapy-that-edits-genes-inside-the-body/"
     },
     {
-      "id": "ieee_4_4031",
+      "id": "ieee_4_2910",
       "source": "ieee",
       "title": "Mitsubishi Electric Research Lab CEO on How He Reached the C-Suite",
       "summary": "The trajectory from researcher to top executive at a leading R&amp;D organization doesn’t happen overnight. It took Anthony Vetro nearly 30 years to climb the corporate ladder at Mitsubishi Electric Research Laboratories, in Cambridge, Mass. He joine",
@@ -1128,10 +1146,10 @@
       "url": "https://spectrum.ieee.org/mitsubishi-electric-research-lab-ceo"
     },
     {
-      "id": "lifespan_5_3485",
+      "id": "lifespan_5_3677",
       "source": "lifespan",
       "title": "Putting the Brakes on Peripheral Nerve Aging",
-      "summary": "Researchers have discovered a gene whose expression diminishes with aging and that may be potentially targeted to fight senescence in peripheral nerves. The cells that repair and protect nerves Peripheral nerves, which extend from the spine into [&#8",
+      "summary": "Researchers have discovered a gene whose expression diminishes with aging and that may be potentially targeted to fight senescence in peripheral nerves. The cells that repair and protect nerves Peripheral nerves, which extend from [&#8230;]",
       "date": "23 Kas 2026",
       "dv": 20261123,
       "cat": [
@@ -1146,7 +1164,7 @@
       "url": "https://lifespan.io/putting-the-brakes-on-peripheral-nerve-aging/"
     },
     {
-      "id": "ieee_5_4905",
+      "id": "ieee_5_6097",
       "source": "ieee",
       "title": "Learn How 5G NTN Architecture, Mobility, and Testing Shape 6G",
       "summary": "What you will learn about: How 3GPP standards from Release 15 to Release 19 built the foundation of NR-NTN, and why NTN extends 5G coverage to oceans, rural regions, and disaster zones.How transparent and regenerative satellite payload architectures ",
@@ -1162,24 +1180,6 @@
         "bilim"
       ],
       "url": "https://content.knowledgehub.wiley.com/5g-ntn-takes-flight-a-deep-dive-into-nr-ntn-technology-and-testing-aspects/"
-    },
-    {
-      "id": "singularity_4_6943",
-      "source": "singularity",
-      "title": "This Week’s Awesome Tech Stories From Around the Web (Through November 21)",
-      "summary": "Every week, we scour the web for important, insightful, and fascinating stories in science and technology. The post This Week’s Awesome Tech Stories From Around the Web (Through November 21) appeared first on SingularityHub.",
-      "date": "21 Kas 2026",
-      "dv": 20261121,
-      "cat": [
-        "longevity"
-      ],
-      "viral": 52,
-      "tiktok": "5K-20K",
-      "factStatus": "verified",
-      "tags": [
-        "bilim"
-      ],
-      "url": "https://singularityhub.com/2026/11/21/this-weeks-awesome-tech-stories-from-around-the-web-through-november-21-2/"
     }
   ],
   "sources": [
