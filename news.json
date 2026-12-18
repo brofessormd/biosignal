@@ -1,9 +1,45 @@
 {
-  "updated": "2026-12-18T12:23:57.153148+00:00",
+  "updated": "2026-12-18T18:37:55.270405+00:00",
   "count": 65,
   "news": [
     {
-      "id": "mit_0_9292",
+      "id": "singularity_0_5478",
+      "source": "singularity",
+      "title": "New Machine-Resistant Font Confounds AI Crawlers to Help Protect Creative Work",
+      "summary": "To readers, the words look normal. But underneath, the code is scrambled. When an AI scraper attempts to copy or interpret the text, what they extract is effectively nonsense. The post New Machine-Resistant Font Confounds AI Crawlers to Help Protect ",
+      "date": "18 Ara 2026",
+      "dv": 20261218,
+      "cat": [
+        "ai"
+      ],
+      "viral": 62,
+      "tiktok": "10K-40K",
+      "factStatus": "verified",
+      "tags": [
+        "bilim"
+      ],
+      "url": "https://singularityhub.com/2026/12/18/new-machine-resistant-font-confounds-ai-crawlers-to-help-protect-creative-work/"
+    },
+    {
+      "id": "mit_0_3079",
+      "source": "mit",
+      "title": "The Download: Changing Hollywood’s longevity narrative",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or",
+      "date": "18 Ara 2026",
+      "dv": 20261218,
+      "cat": [
+        "longevity"
+      ],
+      "viral": 62,
+      "tiktok": "10K-40K",
+      "factStatus": "verified",
+      "tags": [
+        "longevity"
+      ],
+      "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/"
+    },
+    {
+      "id": "mit_1_5008",
       "source": "mit",
       "title": "Why people aren’t always onboard with longevity research",
       "summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize? These efforts are",
@@ -22,10 +58,10 @@
       "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/"
     },
     {
-      "id": "mit_1_3898",
+      "id": "mit_2_132",
       "source": "mit",
       "title": "The shocking methane math of the data center boom",
-      "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to pro",
+      "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to",
       "date": "18 Ara 2026",
       "dv": 20261218,
       "cat": [
@@ -40,7 +76,7 @@
       "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/"
     },
     {
-      "id": "longevity_0_2174",
+      "id": "longevity_0_7622",
       "source": "longevity",
       "title": "Glemway approved for weight loss – function makes the label",
       "summary": "Novo’s GLP-1/amylin pairing delivers 20%-plus weight loss, but the label’s real novelty is what patients report they can do. Glemway, Novo‘s once-weekly combination of semaglutide and the amylin analogue cagrilintide – known through its trials as Cag",
@@ -58,7 +94,133 @@
       "url": "https://longevity.technology/news/glemway-approved-for-weight-loss-function-makes-the-label/"
     },
     {
-      "id": "nature_0_1003",
+      "id": "longevity_1_2384",
+      "source": "longevity",
+      "title": "$5 million to find out if gut fixes actually work",
+      "summary": "Tiny Health is inviting clinicians, academics and companies to test whether changing the microbiome leads to real health benefits. Walk down any pharmacy aisle, and you will meet the gut. Probiotics, fiber powders, fermented drinks and capsules with ",
+      "date": "18 Ara 2026",
+      "dv": 20261218,
+      "cat": [
+        "longevity"
+      ],
+      "viral": 70,
+      "tiktok": "20K-80K",
+      "factStatus": "verified",
+      "tags": [
+        "microbiome"
+      ],
+      "url": "https://longevity.technology/news/5-million-to-find-out-if-gut-fixes-actually-work/"
+    },
+    {
+      "id": "longevity_2_7728",
+      "source": "longevity",
+      "title": "Can calming the immune system slow ALS?",
+      "summary": "First patients have finished 48 weeks in Coya Therapeutics’ ALSTARS trial, with the key results due in early spring 2027. Our immune system is meant to protect us. In several diseases of the aging brain and nerves, researchers suspect it can also add",
+      "date": "18 Ara 2026",
+      "dv": 20261218,
+      "cat": [
+        "longevity"
+      ],
+      "viral": 92,
+      "tiktok": "100K-500K",
+      "factStatus": "verified",
+      "tags": [
+        "aging"
+      ],
+      "url": "https://longevity.technology/news/can-calming-the-immune-system-slow-als/"
+    },
+    {
+      "id": "longevity_3_1681",
+      "source": "longevity",
+      "title": "uMETHOD secures four patents for adaptive dementia care",
+      "summary": "North Carolina company’s closed-loop care planning method is now covered by four US patents, the first filed before the current wave of AI. Most of us have argued with a thermostat. You set it, the room stays stubbornly cold, and you nudge it up agai",
+      "date": "18 Ara 2026",
+      "dv": 20261218,
+      "cat": [
+        "longevity"
+      ],
+      "viral": 78,
+      "tiktok": "20K-80K",
+      "factStatus": "verified",
+      "tags": [
+        "bilim"
+      ],
+      "url": "https://longevity.technology/news/umethod-secures-four-patents-for-adaptive-dementia-care/"
+    },
+    {
+      "id": "longevity_4_208",
+      "source": "longevity",
+      "title": "Digbi study links gut bacteria and genetic risk to obesity",
+      "summary": "Digbi Health has published a peer-reviewed study examining associations between gut microbiome composition, genetic predisposition and obesity in 3,283 adults enrolled in six employer-sponsored healthcare programs. The post Digbi study links gut bact",
+      "date": "18 Ara 2026",
+      "dv": 20261218,
+      "cat": [
+        "longevity"
+      ],
+      "viral": 84,
+      "tiktok": "50K-200K",
+      "factStatus": "verified",
+      "tags": [
+        "microbiome"
+      ],
+      "url": "https://longevity.technology/news/digbi-study-links-gut-bacteria-and-genetic-risk-to-obesity/"
+    },
+    {
+      "id": "longevity_5_4286",
+      "source": "longevity",
+      "title": "Nightingale blood test improves prediction of chronic disease risk",
+      "summary": "Nightingale Health’s blood test improved the prediction of several chronic diseases compared with standard clinical risk assessments in a study involving 54,933 members of the Kaiser Permanente Research Bank. The post Nightingale blood test improves ",
+      "date": "18 Ara 2026",
+      "dv": 20261218,
+      "cat": [
+        "longevity"
+      ],
+      "viral": 62,
+      "tiktok": "10K-40K",
+      "factStatus": "verified",
+      "tags": [
+        "bilim"
+      ],
+      "url": "https://longevity.technology/news/nightingale-blood-test-improves-prediction-of-chronic-disease-risk/"
+    },
+    {
+      "id": "longevity_6_2001",
+      "source": "longevity",
+      "title": "AstronauTx secures UK approval for sleep-focused drug trial",
+      "summary": "AstronauTx has received Clinical Trial Authorisation (CTA) from the UK Medicines and Healthcare products Regulatory Agency (MHRA) to begin a first-in-human Phase 1 trial of ATX1225, an investigational oral drug designed to improve sleep quality and c",
+      "date": "18 Ara 2026",
+      "dv": 20261218,
+      "cat": [
+        "longevity"
+      ],
+      "viral": 84,
+      "tiktok": "50K-200K",
+      "factStatus": "verified",
+      "tags": [
+        "bilim"
+      ],
+      "url": "https://longevity.technology/news/astronautx-secures-uk-approval-for-sleep-focused-drug-trial/"
+    },
+    {
+      "id": "longevity_7_888",
+      "source": "longevity",
+      "title": "Amydis study identifies ALS-linked protein deposits in the retina",
+      "summary": "Amydis has published peer-reviewed findings demonstrating that its experimental fluorescent tracer can detect pathological TDP-43 protein deposits in the retinas of people with amyotrophic lateral sclerosis (ALS). The post Amydis study identifies ALS",
+      "date": "18 Ara 2026",
+      "dv": 20261218,
+      "cat": [
+        "longevity"
+      ],
+      "viral": 40,
+      "tiktok": "5K-20K",
+      "factStatus": "verified",
+      "tags": [
+        "bilim"
+      ],
+      "url": "https://longevity.technology/news/amydis-study-identifies-als-linked-protein-deposits-in-the-retina/"
+    },
+    {
+      "id": "nature_0_2435",
       "source": "nature",
       "title": "Multi-organ aging signatures induced by long-term high-fat diet in male mice",
       "summary": "Nature Aging, Published online: 17 December 2026; doi:10.1038/s43587-026-01285-xThe authors find that a long-term high-fat diet in male mice is associated with multi-organ aging through two parallel pathways, immunoglobulin family-associated inflamma",
@@ -76,7 +238,7 @@
       "url": "https://www.nature.com/articles/s43587-026-01285-x"
     },
     {
-      "id": "nature_1_420",
+      "id": "nature_1_3505",
       "source": "nature",
       "title": "DNA methylation mediates the link between aging and Alzheimer’s neuropathology in the human prefrontal cortex",
       "summary": "Nature Aging, Published online: 16 December 2026; doi:10.1038/s43587-026-01284-yThrough the China Brain Multi-omics Atlas Project, Zhou, Zhai, Fang and colleagues generate a lifespan DNA methylation atlas of the human prefrontal cortex and explore th",
@@ -95,7 +257,7 @@
       "url": "https://www.nature.com/articles/s43587-026-01284-y"
     },
     {
-      "id": "nature_2_2348",
+      "id": "nature_2_6277",
       "source": "nature",
       "title": "Fusing depth and breadth in plasma proteomics to scale deep Alzheimer’s phenotyping to global cohorts",
       "summary": "Nature Aging, Published online: 15 December 2026; doi:10.1038/s43587-026-01280-2Tasaki et al. use deeply characterized cohorts to predict approximately 100 clinical and neuropathological traits from plasma proteins in nearly 19,000 individuals, impro",
@@ -114,7 +276,7 @@
       "url": "https://www.nature.com/articles/s43587-026-01280-2"
     },
     {
-      "id": "nature_3_7656",
+      "id": "nature_3_2547",
       "source": "nature",
       "title": "Bridging time scales in epigenetic aging",
       "summary": "Nature Aging, Published online: 11 December 2026; doi:10.1038/s43587-026-01295-9How can rapid, noisy methylation dynamics give rise to epigenetic patterns that persist and change over a lifetime? Ciarchi and colleagues develop a mathematical model in",
@@ -132,7 +294,7 @@
       "url": "https://www.nature.com/articles/s43587-026-01295-9"
     },
     {
-      "id": "nature_4_7634",
+      "id": "nature_4_5756",
       "source": "nature",
       "title": "Genome-wide association study identifies risk loci for intracerebral hemorrhage in 2,024,474 individuals primarily of European and East Asian ancestry",
       "summary": "Nature Aging, Published online: 11 December 2026; doi:10.1038/s43587-026-01274-0Across nine cohorts and covering four ancestries, Wu, Zhu and colleagues perform a genome-wide association analysis and identify ten risk loci for intracerebral hemorrhag",
@@ -150,7 +312,7 @@
       "url": "https://www.nature.com/articles/s43587-026-01274-0"
     },
     {
-      "id": "nature_5_4873",
+      "id": "nature_5_2013",
       "source": "nature",
       "title": "Bone marrow spatiotemporal metabolome identifies disrupted lipid homeostasis as contributory to hematopoietic stem cell aging",
       "summary": "Nature Aging, Published online: 11 December 2026; doi:10.1038/s43587-026-01281-1Metabolic rewiring during aging impacts stem cell function and fate. Here the authors map the spatial metabolism of the bone marrow and report that aging disrupts local l",
@@ -168,7 +330,7 @@
       "url": "https://www.nature.com/articles/s43587-026-01281-1"
     },
     {
-      "id": "nature_6_2365",
+      "id": "nature_6_1535",
       "source": "nature",
       "title": "TSPAN13 spatially organizes epidermal growth factor signaling to support divergent functional outcomes in senescence and cancer",
       "summary": "Nature Aging, Published online: 11 December 2026; doi:10.1038/s43587-026-01272-2Kim, Choi et al. identify a mechanism by which TSPAN13 regulates endosomal condensation and sustained signaling of EGFR, with divergent effects. In senescent cells, EGFR ",
@@ -187,7 +349,7 @@
       "url": "https://www.nature.com/articles/s43587-026-01272-2"
     },
     {
-      "id": "nature_7_7017",
+      "id": "nature_7_3868",
       "source": "nature",
       "title": "A temporal hierarchy determines epigenetic aging",
       "summary": "Nature Aging, Published online: 11 December 2026; doi:10.1038/s43587-026-01268-yProcesses of aging span temporal scales, from millisecond molecular events to physiological changes over decades. Here, using DNA methylation, the authors test how these ",
@@ -205,7 +367,79 @@
       "url": "https://www.nature.com/articles/s43587-026-01268-y"
     },
     {
-      "id": "webrazzi_0_6294",
+      "id": "ieee_0_1392",
+      "source": "ieee",
+      "title": "Why Tonga Is Betting on Underwater Volcano Power",
+      "summary": "The Kingdom of Tonga wants to move away from the expensive imported diesel fuel it uses to generate electricity. But the South Pacific island nation’s lack of land and frequent storms discourage building new energy generation above ground—or even abo",
+      "date": "18 Ara 2026",
+      "dv": 20261218,
+      "cat": [
+        "longevity"
+      ],
+      "viral": 52,
+      "tiktok": "5K-20K",
+      "factStatus": "verified",
+      "tags": [
+        "bilim"
+      ],
+      "url": "https://spectrum.ieee.org/tonga-offshore-geothermal"
+    },
+    {
+      "id": "webrazzi_0_740",
+      "source": "webrazzi",
+      "title": "Yapay zeka destekli fintech girişimi Crux, 100 milyon dolar yatırım aldı",
+      "summary": "Yapay zeka destekli fintech girişimi Crux, 100 milyon dolar yatırım aldı. Şirketin 100 milyon dolarlık C serisi yatırım turuna G2 Venture Partners ve California State Teachers Retirement System (CalST...",
+      "date": "18 Ara 2026",
+      "dv": 20261218,
+      "cat": [
+        "longevity"
+      ],
+      "viral": 40,
+      "tiktok": "5K-20K",
+      "factStatus": "verified",
+      "tags": [
+        "bilim"
+      ],
+      "url": "https://webrazzi.com/2026/12/18/yapay-zeka-destekli-fintech-girisimi-crux-100-milyon-dolar-yatirim-aldi/"
+    },
+    {
+      "id": "webrazzi_1_5382",
+      "source": "webrazzi",
+      "title": "Google, Finance uygulamasını iPhone için dünya genelinde kullanıma sundu",
+      "summary": "Google, finans platformu Google Finance’in iOS uygulamasını dünya genelinde kullanıma sundu. Google'ın 17 Aralık'ta paylaştığı blog yazısıyla duyurulan uygulama, hem App Store’da hem de Google Play’de...",
+      "date": "18 Ara 2026",
+      "dv": 20261218,
+      "cat": [
+        "longevity"
+      ],
+      "viral": 52,
+      "tiktok": "5K-20K",
+      "factStatus": "verified",
+      "tags": [
+        "bilim"
+      ],
+      "url": "https://webrazzi.com/2026/12/18/google-finance-uygulamasini-iphone-icin-dunya-genelinde-kullanima-sundu/"
+    },
+    {
+      "id": "webrazzi_2_3649",
+      "source": "webrazzi",
+      "title": "Lovable ile artık iOS ve Android uygulamaları geliştirilebiliyor",
+      "summary": "Yapay zeka destekli yazılım geliştirme platformu Lovable, kullanıcıların iOS ve Android için native mobil uygulamalar geliştirmesine imkan tanıyan yeni özelliğini duyurdu. Tüm abonelik planlarında kul...",
+      "date": "18 Ara 2026",
+      "dv": 20261218,
+      "cat": [
+        "longevity"
+      ],
+      "viral": 40,
+      "tiktok": "5K-20K",
+      "factStatus": "verified",
+      "tags": [
+        "bilim"
+      ],
+      "url": "https://webrazzi.com/2026/12/18/lovable-ile-artik-ios-ve-android-uygulamalari-gelistirilebiliyor/"
+    },
+    {
+      "id": "webrazzi_3_9959",
       "source": "webrazzi",
       "title": "Mistral, iki yeni yapay zeka modeli tanıttı",
       "summary": "Fransa merkezli yapay zeka girişimi Mistral AI, Mistral 5 Nano ve Mistral 5 Flash isimli iki yeni açık ağırlıklı yapay zeka modelini tanıttı. Şirket, Nvidia iş birliğiyle geliştirdiği yeni modelleriyl...",
@@ -223,7 +457,7 @@
       "url": "https://webrazzi.com/2026/12/18/mistral-iki-yeni-yapay-zeka-modeli-tanitti/"
     },
     {
-      "id": "webrazzi_1_6712",
+      "id": "webrazzi_4_5398",
       "source": "webrazzi",
       "title": "Meta, Muse Realtime Voice modelini geliştiricilerin kullanımına açtı",
       "summary": "Meta, Muse Realtime Voice modelini API üzerinden geliştiricilerin kullanımına sundu. Şirketin Muse asistanında kullanılan model, artık farklı uygulamalara da entegre edilebilecek. Speech-to-speech tek...",
@@ -241,7 +475,7 @@
       "url": "https://webrazzi.com/2026/12/18/meta-muse-realtime-voice-modelini-gelistiricilerin-kullanimina-acti/"
     },
     {
-      "id": "webrazzi_2_8735",
+      "id": "webrazzi_5_7894",
       "source": "webrazzi",
       "title": "LinkedIn profilinizi dijital kartvizite dönüştüren özellik: LinkedIn Business Card",
       "summary": "Özellikle konferanslarda, sektörel etkinliklerde ve iş toplantılarında yeni tanıştığımız kişilerle iletişim bilgilerimizi paylaşmak için sıklıkla LinkedIn'e başvuruyoruz. LinkedIn, geçtiğimiz ay kulla...",
@@ -259,7 +493,7 @@
       "url": "https://webrazzi.com/2026/12/18/linkedin-profilinizi-dijital-kartvizite-donusturen-ozellik-linkedin-business-card/"
     },
     {
-      "id": "webrazzi_3_6965",
+      "id": "webrazzi_6_8322",
       "source": "webrazzi",
       "title": "OpenAI, ChatGPT'nin Dots asistanını Apple Watch'a getirdi",
       "summary": "OpenAI, ChatGPT'nin kişisel yapay zeka ajanı Dots'u Apple Watch'a getirdi. Yeni özellikle birlikte kullanıcılar, iPhone uygulamasında olduğu gibi Apple Watch üzerinden de Dots'u arayabiliyor, mesaj ya...",
@@ -277,7 +511,7 @@
       "url": "https://webrazzi.com/2026/12/18/openai-chatgpt-nin-dots-asistanini-apple-watch-a-getirdi/"
     },
     {
-      "id": "webrazzi_4_2377",
+      "id": "webrazzi_7_5815",
       "source": "webrazzi",
       "title": "Anthropic'ten Claude'un bilimsel hipotezlerini araştıracak bilim insanlarına 100 milyon dolarlık destek",
       "summary": "Yapay zeka şirketi Anthropic, bilimsel araştırmalarda yapay zeka kullanımını yaygınlaştırmaya yönelik yeni bir adım attı. Şirket, yapay zeka modeli Claude ile yürüttüğü biyoloji araştırmaları sonucund...",
@@ -295,7 +529,7 @@
       "url": "https://webrazzi.com/2026/12/18/anthropic-ten-claude-un-bilimsel-hipotezlerini-arastiracak-bilim-insanlarina-100-milyon-dolarlik-destek/"
     },
     {
-      "id": "webrazzi_5_2262",
+      "id": "webrazzi_8_2137",
       "source": "webrazzi",
       "title": "Perplexity, Claude Code ve Cursor'a rakip kodlama agent'ını tanıttı",
       "summary": "Yapay zeka destekli arama motoruyla tanıdığımız Perplexity, yazılım geliştirme alanına adım atıyor. Şirket, kendi mühendislik ekibinin de kullandığı yapay zeka destekli kodlama aracı Perplexity for En...",
@@ -313,7 +547,7 @@
       "url": "https://webrazzi.com/2026/12/18/perplexity-claude-code-ve-cursora-rakip-kodlama-agentini-tanitti/"
     },
     {
-      "id": "webrazzi_6_1527",
+      "id": "webrazzi_9_7189",
       "source": "webrazzi",
       "title": "Anthropic, Claude'a uygulamalar arası sesli yazma ve canlı çeviri özellikleri ekledi",
       "summary": "Anthropic, yapay zeka destekli asistanı Claude'un sesli etkileşim yeteneklerini genişleten bir dizi yeni özellik duyurdu. Şirket, Quick Write adını verdiği yeni özellikle Claude'u kendi sohbet arayüzü...",
@@ -331,10 +565,10 @@
       "url": "https://webrazzi.com/2026/12/18/anthropic-claudea-uygulamalar-arasi-sesli-yazma-ve-canli-ceviri-ozellikleri-ekledi/"
     },
     {
-      "id": "lifespan_0_1680",
+      "id": "lifespan_0_8253",
       "source": "lifespan",
       "title": "Reversing a Feedback Loop of Kidney Senescence",
-      "summary": "Researchers have found that senescent cells and inflammatory macrophages aggravate one another, discovered ways to undo this process, and published their findings in [&#8230;]",
+      "summary": "Researchers have found that senescent cells and inflammatory macrophages aggravate one another, discovered ways to undo this process, and published their findings in Cell Reports. Senescence, macrophages, [&#8230;]",
       "date": "17 Ara 2026",
       "dv": 20261217,
       "cat": [
@@ -349,7 +583,7 @@
       "url": "https://lifespan.io/reversing-a-feedback-loop-of-kidney-senescence/"
     },
     {
-      "id": "singularity_0_1532",
+      "id": "singularity_1_4713",
       "source": "singularity",
       "title": "The Brain May Be Running Algorithms Mathematicians Invented Decades Ago",
       "summary": "Learning how the brain tracks competing choices could help us understand what happens when decision-making breaks down. The post The Brain May Be Running Algorithms Mathematicians Invented Decades Ago appeared first on SingularityHub.",
@@ -367,7 +601,7 @@
       "url": "https://singularityhub.com/2026/12/17/the-brain-may-be-running-algorithms-mathematicians-invented-decades-ago/"
     },
     {
-      "id": "mit_2_1173",
+      "id": "mit_3_1548",
       "source": "mit",
       "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
       "summary": "Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth. The lead characters of Death Becomes Her met an equally awful fate. So did more eviden",
@@ -385,7 +619,7 @@
       "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/"
     },
     {
-      "id": "mit_3_3797",
+      "id": "mit_4_1513",
       "source": "mit",
       "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
       "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The technology is bei",
@@ -403,7 +637,7 @@
       "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/"
     },
     {
-      "id": "mit_4_5892",
+      "id": "mit_5_2755",
       "source": "mit",
       "title": "Why is the world so worried about China’s control of rare earths?",
       "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political ",
@@ -421,7 +655,7 @@
       "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/"
     },
     {
-      "id": "mit_5_1475",
+      "id": "mit_6_7446",
       "source": "mit",
       "title": "These 10 charts show what changed in AI in 2026",
       "summary": "It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.&#160; At the same time, the AI boom continues to concentrat",
@@ -439,7 +673,7 @@
       "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"
     },
     {
-      "id": "longevity_1_7739",
+      "id": "longevity_8_2485",
       "source": "longevity",
       "title": "Bean bets that healthspan begins before high school",
       "summary": "Virtual pediatric obesity clinic closes a $15 million seed round and plans to extend care to children as young as two. Most longevity medicine begins in middle age, with a blood panel and a vague sense of foreboding. Bean starts rather earlier. The N",
@@ -457,7 +691,7 @@
       "url": "https://longevity.technology/news/bean-bets-that-healthspan-begins-before-high-school/"
     },
     {
-      "id": "longevity_2_1233",
+      "id": "longevity_9_6361",
       "source": "longevity",
       "title": "Biological age needs error bars",
       "summary": "Decades founder Eva Novak on why biological age tests are worth having, and why they should come with a range rather than a verdict. Few numbers in longevity are as satisfying as a good biological age. Three years younger than your passport, a protoc",
@@ -475,7 +709,7 @@
       "url": "https://longevity.technology/news/biological-age-needs-error-bars/"
     },
     {
-      "id": "longevity_3_2950",
+      "id": "longevity_10_6111",
       "source": "longevity",
       "title": "MBX Biosciences’ monthly shot trims up to 10.6% of body weight",
       "summary": "MBX Biosciences reports up to 10.6% body weight loss in 12 weeks with MBX 4291, though the study is small and the work is far from finished. Weekly injections have changed obesity medicine. They have also given millions of people a new chore. MBX Bio",
@@ -493,7 +727,7 @@
       "url": "https://longevity.technology/news/mbx-biosciences-monthly-shot-trims-up-to-10-6-of-body-weight/"
     },
     {
-      "id": "longevity_4_626",
+      "id": "longevity_11_5576",
       "source": "longevity",
       "title": "C2N partners with Isaac Health on faster dementia care",
       "summary": "C2N Diagnostics and Isaac Health are linking an Alzheimer’s blood test with online specialists to shorten a long, anxious wait. Your mother has started missing appointments. She repeats a question she asked ten minutes ago. You finally persuade her t",
@@ -511,7 +745,7 @@
       "url": "https://longevity.technology/news/c2n-partners-with-isaac-health-on-faster-dementia-care/"
     },
     {
-      "id": "longevity_5_1412",
+      "id": "longevity_12_386",
       "source": "longevity",
       "title": "AstraZeneca agrees $10.1bn deal for Rhythm Pharmaceuticals",
       "summary": "AstraZeneca has agreed to acquire Rhythm Pharmaceuticals in a deal valued at approximately $10.1 billion upfront, expanding its rare disease business into genetically driven obesity. The post AstraZeneca agrees $10.1bn deal for Rhythm Pharmaceuticals",
@@ -529,7 +763,7 @@
       "url": "https://longevity.technology/news/astrazeneca-agrees-10-1bn-deal-for-rhythm-pharmaceuticals/"
     },
     {
-      "id": "longevity_6_5923",
+      "id": "longevity_13_3740",
       "source": "longevity",
       "title": "HAYA moves cardiac fibrosis drug into patient testing",
       "summary": "HAYA Therapeutics has completed the first part of its Phase 1 clinical trial of HTX-001 and dosed the first patient with nonobstructive hypertrophic cardiomyopathy (nHCM), advancing the investigational therapy into patient testing. The post HAYA move",
@@ -547,7 +781,7 @@
       "url": "https://longevity.technology/news/haya-moves-cardiac-fibrosis-drug-into-patient-testing/"
     },
     {
-      "id": "longevity_7_8109",
+      "id": "longevity_14_3329",
       "source": "longevity",
       "title": "NuBioAge schedules 2027 longevity medicine conference",
       "summary": "nuBioAge will host its 2027 Clinical Application of Longevity Medicine (CALM) Conference on February 19-20 at the Omni Hotel Fort Lauderdale in Florida, bringing together clinicians, healthcare executives and industry representatives to discuss devel",
@@ -565,7 +799,7 @@
       "url": "https://longevity.technology/news/nubioage-schedules-2027-longevity-medicine-conference/"
     },
     {
-      "id": "webrazzi_7_9164",
+      "id": "webrazzi_10_5442",
       "source": "webrazzi",
       "title": "Webrazzi Sessions: Builders'ta bizi neler bekliyor?",
       "summary": "Terminal Kadıköy'de yer alan Paribu Art'ta gerçekleştireceğimiz Webrazzi Sessions, teknoloji dünyasındaki hızlı değişimi farklı formatlar ve odaklı içeriklerle ele almayı hedefliyor. Gerçek kullanım s...",
@@ -583,7 +817,7 @@
       "url": "https://webrazzi.com/2026/12/17/webrazzi-sessions-builders-ta-bizi-neler-bekliyor/"
     },
     {
-      "id": "webrazzi_8_6960",
+      "id": "webrazzi_11_1188",
       "source": "webrazzi",
       "title": "Ramp, 78 milyar dolar değerleme üzerinden 3 milyar dolar yatırım aldı",
       "summary": "Finansal teknolojilere odaklanan Ramp, 78 milyar dolar değerleme üzerinden 3 milyar dolar yatırım aldı. Coatue Management'ın liderliğinde gerçekleşen yatırım turunda Thrive Capital, Founders Fund ve T...",
@@ -601,7 +835,7 @@
       "url": "https://webrazzi.com/2026/12/17/ramp-78-milyar-dolar-degerleme-uzerinden-3-milyar-dolar-yatirim-aldi/"
     },
     {
-      "id": "webrazzi_9_2840",
+      "id": "webrazzi_12_9824",
       "source": "webrazzi",
       "title": "TikTok, Avrupa Komisyonu'ndan bağımlılık yaratan tasarımı nedeniyle 1,91 milyar euro ceza aldı",
       "summary": "Sosyal medya platformu TikTok'un kullanıcıları platformda daha uzun süre tutan tasarım özellikleri, Avrupa Komisyonu'nun incelemesine konu oldu. Komisyon, sonsuz kaydırma, otomatik video oynatma ve ki...",
@@ -619,7 +853,7 @@
       "url": "https://webrazzi.com/2026/12/17/tiktok-avrupa-komisyonu-ndan-bagimlilik-yaratan-tasarimi-nedeniyle-1-91-milyar-euro-ceza-aldi/"
     },
     {
-      "id": "webrazzi_10_8326",
+      "id": "webrazzi_13_7817",
       "source": "webrazzi",
       "title": "Cyera, 20 milyar dolar değerleme üzerinden 1 milyar dolar yatırım aldı",
       "summary": "Siber güvenlik şirketi Cyera, 1 milyar dolar yatırım aldı. Şirketin 1 milyar dolarlık yatırım turuna Cyberstarts liderlik etti. Cyera'nın yatırım turunda Accel, Blackstone, Coatue Management, Goldman ...",
@@ -637,7 +871,7 @@
       "url": "https://webrazzi.com/2026/12/17/cyera-20-milyar-dolar-degerleme-uzerinden-1-milyar-dolar-yatirim-aldi/"
     },
     {
-      "id": "webrazzi_11_3972",
+      "id": "webrazzi_14_1769",
       "source": "webrazzi",
       "title": "Meta, yeni görsel ve video üretim modelleri Muse Image 2 ve Muse Video 2'yi tanıttı",
       "summary": "Meta, görsel ve video üretimine odaklanan yeni yapay zeka modelleri Muse Image 2 ve Muse Video 2'yi tanıttı. Şirket, yeni modelleriyle birlikte yapay zeka asistanı Muse'un içerik üretme ve düzenleme y...",
@@ -655,61 +889,7 @@
       "url": "https://webrazzi.com/2026/12/17/meta-yeni-gorsel-ve-video-uretim-modelleri-muse-image-2-ve-muse-video-2-yi-tanitti/"
     },
     {
-      "id": "webrazzi_12_47",
-      "source": "webrazzi",
-      "title": "Google'dan 1 milyar dolarlık uzlaşma sonrası okullara yapay zekasız arama seçeneği",
-      "summary": "Google, çocukların yapay zeka araçlarına erişimi konusunda okul yöneticilerine ve ebeveynlere daha fazla kontrol sağlayacağını duyurdu. Şirketin bu kararı, ABD Federal Ticaret Komisyonu (FTC) ile çocu...",
-      "date": "17 Ara 2026",
-      "dv": 20261217,
-      "cat": [
-        "longevity"
-      ],
-      "viral": 40,
-      "tiktok": "5K-20K",
-      "factStatus": "verified",
-      "tags": [
-        "bilim"
-      ],
-      "url": "https://webrazzi.com/2026/12/17/google-dan-1-milyar-dolarlik-uzlasma-sonrasi-okullara-yapay-zekasiz-arama-secenegi/"
-    },
-    {
-      "id": "webrazzi_13_4234",
-      "source": "webrazzi",
-      "title": "Adobe, Photoshop ve Lightroom’da üretken yapay zekayı kapatma seçeneği sunacak",
-      "summary": "Adobe, Photoshop ve Lightroom dahil Creative Cloud uygulamalarında tüm üretken yapay zeka özelliklerini kapatan bir ayarı kullanıma sunmaya başladı. Adım, fotoğrafçıların şikayetlerinin ve New York Ti...",
-      "date": "17 Ara 2026",
-      "dv": 20261217,
-      "cat": [
-        "longevity"
-      ],
-      "viral": 40,
-      "tiktok": "5K-20K",
-      "factStatus": "verified",
-      "tags": [
-        "bilim"
-      ],
-      "url": "https://webrazzi.com/2026/12/17/adobe-photoshop-ve-lightroomda-uretken-yapay-zekayi-kapatma-secenegi-sunacak/"
-    },
-    {
-      "id": "webrazzi_14_720",
-      "source": "webrazzi",
-      "title": "Databricks, 236 milyar dolar değerleme üzerinden 4 milyar dolar yatırım aldı",
-      "summary": "Veri analitiği şirketi Databricks, 4 milyar dolar yatırım aldı. Şirketin 4 milyar dolarlık yatırım turuna TPG, Clearlake, J.P. Morgan Asset Management ve T. Rowe Price ortaklaşa liderlik etti. ABD mer...",
-      "date": "17 Ara 2026",
-      "dv": 20261217,
-      "cat": [
-        "longevity"
-      ],
-      "viral": 40,
-      "tiktok": "5K-20K",
-      "factStatus": "verified",
-      "tags": [
-        "bilim"
-      ],
-      "url": "https://webrazzi.com/2026/12/17/databricks-236-milyar-dolar-degerleme-uzerinden-4-milyar-dolar-yatirim-aldi/"
-    },
-    {
-      "id": "mit_6_7511",
+      "id": "mit_7_6779",
       "source": "mit",
       "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
       "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Bots have taken over the internet. The data confirms it.&#160; The internet has never been busier, b",
@@ -727,7 +907,7 @@
       "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/"
     },
     {
-      "id": "mit_7_6448",
+      "id": "mit_8_7607",
       "source": "mit",
       "title": "Bots have taken over the internet. The data confirms it",
       "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.&#160; That&#8217;s the headline finding from the latest yearly review pulled together by t",
@@ -745,7 +925,7 @@
       "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
     },
     {
-      "id": "mit_8_2775",
+      "id": "mit_9_5429",
       "source": "mit",
       "title": "Modernizing enterprise infrastructure for AI",
       "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to ",
@@ -763,152 +943,7 @@
       "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
     },
     {
-      "id": "mit_9_3644",
-      "source": "mit",
-      "title": "Making data security an advantage in the AI era",
-      "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography manda",
-      "date": "16 Ara 2026",
-      "dv": 20261216,
-      "cat": [
-        "ai"
-      ],
-      "viral": 60,
-      "tiktok": "10K-40K",
-      "factStatus": "verified",
-      "tags": [
-        "AI"
-      ],
-      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/"
-    },
-    {
-      "id": "longevity_8_4747",
-      "source": "longevity",
-      "title": "Cellino unveils Nebula to automate patient-specific stem cells",
-      "summary": "Cellino’s AI-and-laser platform aims to turn months of cleanroom craft into routine production – but the hardest tests are still to come. Stem cell science has rarely lacked promise; what it has lacked is a production line. On 9 December, Cellino cof",
-      "date": "16 Ara 2026",
-      "dv": 20261216,
-      "cat": [
-        "longevity"
-      ],
-      "viral": 63,
-      "tiktok": "10K-40K",
-      "factStatus": "verified",
-      "tags": [
-        "bilim"
-      ],
-      "url": "https://longevity.technology/news/cellino-unveils-nebula-to-automate-patient-specific-stem-cells/"
-    },
-    {
-      "id": "longevity_9_29",
-      "source": "longevity",
-      "title": "Biolexis’ once-daily GLP-1 pill takes its first real test",
-      "summary": "Biolexis Therapeutics has dosed the first patients in a 12-week trial of BLX-7006, and muscle is already part of the longer plan. The weight-loss drug race has a comfort problem. Medicines that copy the gut hormone GLP-1 can reduce appetite and impro",
-      "date": "16 Ara 2026",
-      "dv": 20261216,
-      "cat": [
-        "longevity"
-      ],
-      "viral": 87,
-      "tiktok": "50K-200K",
-      "factStatus": "verified",
-      "tags": [
-        "bilim"
-      ],
-      "url": "https://longevity.technology/news/biolexis-once-daily-glp-1-pill-takes-its-first-real-test/"
-    },
-    {
-      "id": "longevity_10_6755",
-      "source": "longevity",
-      "title": "FDA fast lane widens for XellSmart’s Parkinson’s stem cell shot",
-      "summary": "XellSmart’s off-the-shelf XS411 earns RMAT status after nine patients showed motor gains and no tumor growth on MRI. Shanghai- and Suzhou-based XellSmart Biopharmaceutical has collected a second FDA development label for its Parkinson’s cell therapy ",
-      "date": "16 Ara 2026",
-      "dv": 20261216,
-      "cat": [
-        "longevity"
-      ],
-      "viral": 74,
-      "tiktok": "20K-80K",
-      "factStatus": "verified",
-      "tags": [
-        "parkinson",
-        "FDA"
-      ],
-      "url": "https://longevity.technology/news/fda-fast-lane-widens-for-xellsmarts-parkinsons-stem-cell-shot/"
-    },
-    {
-      "id": "longevity_11_7927",
-      "source": "longevity",
-      "title": "Dubai wants to scan your skin, then train your cells",
-      "summary": "AEON Clinic brought AI face analysis, body scanning and low-oxygen breathing sessions to the LIVX show at Expo City Dubai. Picture a trade show where you can walk up to a stand, have an AI system study your face, step over to a body scanner and hear ",
-      "date": "16 Ara 2026",
-      "dv": 20261216,
-      "cat": [
-        "ai"
-      ],
-      "viral": 50,
-      "tiktok": "5K-20K",
-      "factStatus": "verified",
-      "tags": [
-        "bilim"
-      ],
-      "url": "https://longevity.technology/news/dubai-wants-to-scan-your-skin-then-train-your-cells/"
-    },
-    {
-      "id": "longevity_12_4835",
-      "source": "longevity",
-      "title": "Voyager halts Alzheimer’s tau antibody after Phase 1/2 results",
-      "summary": "Voyager Therapeutics is discontinuing development of its investigational Alzheimer’s disease antibody VY7523 after a Phase 1/2 multiple ascending dose trial showed no effect on pathological tau accumulation, despite demonstrating target engagement. T",
-      "date": "16 Ara 2026",
-      "dv": 20261216,
-      "cat": [
-        "longevity"
-      ],
-      "viral": 61,
-      "tiktok": "10K-40K",
-      "factStatus": "verified",
-      "tags": [
-        "alzheimer"
-      ],
-      "url": "https://longevity.technology/news/voyager-halts-alzheimers-tau-antibody-after-phase-1-2-results/"
-    },
-    {
-      "id": "longevity_13_3431",
-      "source": "longevity",
-      "title": "uMETHOD Health secures fourth US patent for dementia care platform",
-      "summary": "uMETHOD Health has secured its fourth US patent for its artificial intelligence-based clinical decision support platform, expanding its intellectual property portfolio covering personalized care planning for patients with cognitive impairment and dem",
-      "date": "16 Ara 2026",
-      "dv": 20261216,
-      "cat": [
-        "ai"
-      ],
-      "viral": 76,
-      "tiktok": "20K-80K",
-      "factStatus": "verified",
-      "tags": [
-        "AI"
-      ],
-      "url": "https://longevity.technology/news/umethod-health-secures-fourth-us-patent-for-dementia-care-platform/"
-    },
-    {
-      "id": "longevity_14_6496",
-      "source": "longevity",
-      "title": "Tiny Health makes $5m available for microbiome studies",
-      "summary": "Tiny Health has opened applications for a $5 million Microbiome Research Program designed to support interventional studies examining how interventions affect the microbiome and whether those changes translate into measurable health outcomes. The pos",
-      "date": "16 Ara 2026",
-      "dv": 20261216,
-      "cat": [
-        "longevity"
-      ],
-      "viral": 61,
-      "tiktok": "10K-40K",
-      "factStatus": "verified",
-      "tags": [
-        "microbiome"
-      ],
-      "url": "https://longevity.technology/news/tiny-health-makes-5m-available-for-microbiome-studies/"
-    },
-    {
-      "id": "ieee_0_6574",
+      "id": "ieee_1_2967",
       "source": "ieee",
       "title": "Celebrating the IEEE Future Tech Explorers Challenge Champions",
       "summary": "What’s an engaging way to motivate IEEE’s global community to develop innovative educational programs for youngsters, sparking their interest in engineering and inspiring them to solve real-world problems? Hold a challenge to solicit their ideas.That",
@@ -926,10 +961,10 @@
       "url": "https://spectrum.ieee.org/2026-ieee-future-tech-explorers"
     },
     {
-      "id": "lifespan_1_2545",
+      "id": "lifespan_1_3102",
       "source": "lifespan",
       "title": "A Gut Microbial Metabolite Alters RNA Splicing in the Brain",
-      "summary": "A new study shows that TMAO, a microbial metabolite that becomes more abundant with age, affects how brain cells process RNA. This could help explain its previously observed detrimental effects on cognition [1]. Finding candidates [&#8230;]",
+      "summary": "A new study shows that TMAO, a microbial metabolite that becomes more abundant with age, affects how brain cells process RNA. This could help explain its previously observed detrimental effects on [&#8230;]",
       "date": "15 Ara 2026",
       "dv": 20261215,
       "cat": [
@@ -944,7 +979,7 @@
       "url": "https://lifespan.io/a-gut-microbial-metabolite-alters-rna-splicing-in-the-brain/"
     },
     {
-      "id": "singularity_1_8009",
+      "id": "singularity_2_1586",
       "source": "singularity",
       "title": "These Engineered Immune Cells Cleared Toxic Alzheimer’s Plaques in Mice",
       "summary": "Giving CAR T cells staying power in the brain could open new avenues for treating Alzheimer’s and other neurological diseases. The post These Engineered Immune Cells Cleared Toxic Alzheimer&#8217;s Plaques in Mice appeared first on SingularityHub.",
@@ -962,7 +997,7 @@
       "url": "https://singularityhub.com/2026/12/15/these-engineered-immune-cells-cleared-toxic-alzheimers-plaques-in-mice/"
     },
     {
-      "id": "ieee_1_4093",
+      "id": "ieee_2_5930",
       "source": "ieee",
       "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
       "summary": "This article is brought to you by TARSBOT.For the past few years, embodied AI has often been discussed through high-profile demonstrations: humanoid robots performing on the stage, dexterous hands manipulating objects, or an embodied AI model learnin",
@@ -980,10 +1015,10 @@
       "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots"
     },
     {
-      "id": "lifespan_2_6430",
+      "id": "lifespan_2_2131",
       "source": "lifespan",
       "title": "A Potential Molecular Reason Why Exercise Improves Memory",
-      "summary": "Publishing in Nature Aging, researchers have found that extracellular vesicles (EVs) produced during exercise improve memory in a mouse model of Alzheimer&#8217;s. Exercise is known to improve [&#8230;]",
+      "summary": "Publishing in Nature Aging, researchers have found that extracellular vesicles (EVs) produced during exercise improve memory in a mouse model of Alzheimer&#8217;s. Exercise is known [&#8230;]",
       "date": "14 Ara 2026",
       "dv": 20261214,
       "cat": [
@@ -999,7 +1034,7 @@
       "url": "https://lifespan.io/a-potential-molecular-reason-why-exercise-improves-memory/"
     },
     {
-      "id": "singularity_2_6951",
+      "id": "singularity_3_154",
       "source": "singularity",
       "title": "Tech Giants Want Your AI Context to Follow You Between Tools",
       "summary": "Choosing an AI agent could soon be less about committing to a platform and more about picking the best tool for the job. The post Tech Giants Want Your AI Context to Follow You Between Tools appeared first on SingularityHub.",
@@ -1017,7 +1052,7 @@
       "url": "https://singularityhub.com/2026/12/14/tech-giants-want-your-ai-context-to-follow-you-between-tools/"
     },
     {
-      "id": "ieee_2_5088",
+      "id": "ieee_3_6630",
       "source": "ieee",
       "title": "IEEE TryEngineering At 20 Continues to Inspire Future Engineers",
       "summary": "IEEE launched TryEngineering in 2006, administered by IEEE Educational Activities, with a simple but ambitious goal: make engineering more accessible, understandable, and engaging for preuniversity students and educators. What began as a website feat",
@@ -1035,7 +1070,7 @@
       "url": "https://spectrum.ieee.org/tryengineering-at-20"
     },
     {
-      "id": "singularity_3_4221",
+      "id": "singularity_4_3335",
       "source": "singularity",
       "title": "This Week’s Awesome Tech Stories From Around the Web (Through December 12)",
       "summary": "Every week, we scour the web for important, insightful, and fascinating stories in science and technology. The post This Week’s Awesome Tech Stories From Around the Web (Through December 12) appeared first on SingularityHub.",
@@ -1053,10 +1088,10 @@
       "url": "https://singularityhub.com/2026/12/12/this-weeks-awesome-tech-stories-from-around-the-web-through-december-12-2/"
     },
     {
-      "id": "lifespan_3_1230",
+      "id": "lifespan_3_7394",
       "source": "lifespan",
       "title": "Blocking Inflammation Improves Amyloid Clearance in Mice",
-      "summary": "Scientists have found that activating the cGAS-STING pathway in microglia interferes with their ability to engulf amyloid plaques, while blocking it improves memory even late into the disease [1]. Microglia [&#8230;]",
+      "summary": "Scientists have found that activating the cGAS-STING pathway in microglia interferes with their ability to engulf amyloid plaques, while blocking it improves memory even [&#8230;]",
       "date": "11 Ara 2026",
       "dv": 20261211,
       "cat": [
@@ -1071,7 +1106,7 @@
       "url": "https://lifespan.io/blocking-inflammation-improves-amyloid-clearance-in-mice/"
     },
     {
-      "id": "singularity_4_7187",
+      "id": "singularity_5_2287",
       "source": "singularity",
       "title": "AI Might Be Skewing Intelligence Analysts’ Thinking",
       "summary": "The rise of AI requires that people not only reflect on their own thinking but also on how AI shapes their reasoning. The post AI Might Be Skewing Intelligence Analysts’ Thinking appeared first on SingularityHub.",
@@ -1089,7 +1124,7 @@
       "url": "https://singularityhub.com/2026/12/11/ai-might-be-skewing-intelligence-analysts-thinking/"
     },
     {
-      "id": "ieee_3_3187",
+      "id": "ieee_4_555",
       "source": "ieee",
       "title": "A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom",
       "summary": "Since its launch in 2009, IEEE Smart Village (ISV) has supported more than 190 projects that deliver reliable electricity and foster entrepreneurship worldwide. The program is supported by multiple IEEE societies and the IEEE Foundation.ISV functions",
@@ -1107,7 +1142,7 @@
       "url": "https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria"
     },
     {
-      "id": "ieee_4_1196",
+      "id": "ieee_5_8203",
       "source": "ieee",
       "title": "Humans Have Rights. Machines Do Not.",
       "summary": "This story was originally published by Tech Policy Press.Last year, Character.AI asked a federal court in Florida to dismiss a wrongful-death suit, brought by the mother of a fourteen-year-old boy who had killed himself after months of conversation w",
@@ -1125,59 +1160,22 @@
       "url": "https://spectrum.ieee.org/human-vs-machine-rights"
     },
     {
-      "id": "lifespan_4_9459",
+      "id": "lifespan_4_6280",
       "source": "lifespan",
       "title": "A Promising Target for Preserving Hearing",
-      "summary": "Researchers have discovered that the heat shock protein Hspa13 is responsible for harming two distinct populations of cells, causing hearing loss in one strain of [&#8230;]",
+      "summary": "Researchers have discovered that the heat shock protein Hspa13 is responsible for harming two distinct populations of cells, causing hearing loss in one [&#8230;]",
       "date": "10 Ara 2026",
       "dv": 20261210,
       "cat": [
         "longevity"
       ],
-      "viral": 50,
+      "viral": 40,
       "tiktok": "5K-20K",
       "factStatus": "verified",
       "tags": [
         "bilim"
       ],
       "url": "https://lifespan.io/a-promising-target-for-preserving-hearing/"
-    },
-    {
-      "id": "singularity_5_6676",
-      "source": "singularity",
-      "title": "ChatGPT and Claude Show Startling Signs They’ve Picked Up the Language of Biology",
-      "summary": "General-purpose AI models are learning to predict and design proteins, rivaling specialized biology tools. The post ChatGPT and Claude Show Startling Signs They&#8217;ve Picked Up the Language of Biology appeared first on SingularityHub.",
-      "date": "10 Ara 2026",
-      "dv": 20261210,
-      "cat": [
-        "ai"
-      ],
-      "viral": 74,
-      "tiktok": "20K-80K",
-      "factStatus": "verified",
-      "tags": [
-        "bilim"
-      ],
-      "url": "https://singularityhub.com/2026/12/10/chatgpt-and-claude-show-startling-signs-theyve-picked-up-the-language-of-biology/"
-    },
-    {
-      "id": "lifespan_5_893",
-      "source": "lifespan",
-      "title": "Clinical Trials Targeting Hallmarks of Aging",
-      "summary": "In a recent review, the authors found that, as of January 1, 2026, 193 clinical trials were investigating 131 pharmacological and biological agents or products targeting at [&#8230;]",
-      "date": "9 Ara 2026",
-      "dv": 20261209,
-      "cat": [
-        "longevity",
-        "ai"
-      ],
-      "viral": 60,
-      "tiktok": "10K-40K",
-      "factStatus": "verified",
-      "tags": [
-        "aging"
-      ],
-      "url": "https://lifespan.io/clinical-trials-targeting-hallmarks-of-aging/"
     }
   ],
   "sources": [
